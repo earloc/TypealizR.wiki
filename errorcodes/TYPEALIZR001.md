@@ -1,1 +1,0 @@
-When this error occurs, the saource-generator was not able to determine the target-projects root directory.
